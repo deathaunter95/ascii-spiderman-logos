@@ -1,0 +1,102 @@
+{
+  "logoMode": {
+    "type": "dropdown",
+    "value": 0,
+    "text": "Logo Mode",
+    "items": [
+      "Cycle (Playlist / All)",
+      "01 \u00b7 Miles Morales \u2014 Into the Spider-Verse (2018)",
+      "02 \u00b7 Miles Morales \u2014 Across the Spider-Verse (2023)",
+      "03 \u00b7 Spider-Man 2099 \u2014 Miguel O'Hara \u00b7 Across the Spider-Verse",
+      "04 \u00b7 Spider-Man \u2014 Tobey Maguire \u00b7 Classic Suit",
+      "05 \u00b7 Spider-Man 2 \u2014 Tobey Maguire \u00b7 Upgraded Suit",
+      "06 \u00b7 Spider-Man 3 \u00b7 Black Suit \u2014 Tobey Maguire \u00b7 Symbiote",
+      "07 \u00b7 The Amazing Spider-Man \u2014 Andrew Garfield \u00b7 Vigilante",
+      "08 \u00b7 The Amazing Spider-Man 2 \u2014 Andrew Garfield \u00b7 Classic",
+      "09 \u00b7 Advanced Suit \u2014 Insomniac PS4",
+      "10 \u00b7 Symbiote Suit \u2014 Insomniac PS5 \u00b7 Spider-Man 2",
+      "11 \u00b7 Stark Suit \u2014 Tom Holland \u00b7 Civil War / Homecoming",
+      "12 \u00b7 Iron Spider \u2014 Tom Holland \u00b7 Infinity War",
+      "13 \u00b7 Final Swing \u2014 Tom Holland \u00b7 No Way Home",
+      "14 \u00b7 Brand New Day \u2014 Tom Holland \u00b7 MCU"
+    ]
+  },
+  "cycleSeconds": {
+    "type": "slider",
+    "min": 0.6,
+    "max": 12.0,
+    "step": 0.2,
+    "value": 2.4,
+    "text": "Cycle Seconds Per Logo"
+  },
+  "logoScale": {
+    "type": "slider",
+    "min": 0.4,
+    "max": 1.4,
+    "step": 0.02,
+    "value": 0.78,
+    "text": "Logo Scale"
+  },
+  "asciiDensity": {
+    "type": "slider",
+    "min": 90,
+    "max": 240,
+    "step": 5,
+    "value": 160,
+    "text": "ASCII Grid Density"
+  },
+  "bloomIntensity": {
+    "type": "slider",
+    "min": 0.0,
+    "max": 1.0,
+    "step": 0.02,
+    "value": 0.32,
+    "text": "Bloom Intensity"
+  },
+  "fpsLimit": {
+    "type": "dropdown",
+    "value": 0,
+    "text": "Target FPS",
+    "items": [
+      "Max (Native Hz)",
+      "120 FPS",
+      "60 FPS",
+      "30 FPS (Battery Saver)"
+    ]
+  },
+  "transitionMode": {
+    "type": "dropdown",
+    "value": 0,
+    "text": "Transition Style",
+    "items": [
+      "Curated Mix (Default)",
+      "CRT Glitch Only",
+      "Geodesic Whip Only",
+      "Clean Cut"
+    ]
+  },
+  "suitAura": {
+    "type": "dropdown",
+    "value": 0,
+    "text": "Suit Aura",
+    "items": [
+      "Contoured SDF Aura (Default)",
+      "Minimal OLED"
+    ]
+  },
+  "showHud": {
+    "type": "checkbox",
+    "value": false,
+    "text": "Show Logo & Era Names"
+  },
+  "fxEnabled": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Ambient Suit FX"
+  },
+  "mouseParallax": {
+    "type": "checkbox",
+    "value": true,
+    "text": "3D Mouse Tilt & Parallax"
+  }
+}

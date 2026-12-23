@@ -1,0 +1,12 @@
+{
+  "AppVersion": "1.0.0.0",
+  "Title": "ASCII Spider-Man Chest Logos (Max Hz)",
+  "Thumbnail": "preview.jpg",
+  "Preview": "preview.jpg",
+  "Desc": "Interactive 3D WebGL2 ASCII wallpaper featuring 14 Spider-Man chest emblems across Spider-Verse, Raimi, TASM, Insomniac, and MCU with CRT Glitch, Adaptive Geodesic Whip-Snap, Symbiote Overtake, and Nanotech Scan transitions.",
+  "Author": "Framekind Labs",
+  "License": "MIT",
+  "Contact": "https://github.com/deathaunter95/ascii-spiderman-logos",
+  "Type": 1,
+  "FileName": "wallpaper.html"
+}

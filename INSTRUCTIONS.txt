@@ -1,0 +1,93 @@
+==========================================================================
+ASCII SPIDER-MAN LOGOS (MAX HZ / 60-120 FPS) - DESKTOP & ANDROID GUIDE
+Framekind Labs - MIT License
+==========================================================================
+
+DEFAULT READY-TO-USE WALLPAPER (NO TWEAKING NEEDED)
+--------------------------------------------------------------------------
+You do NOT need to touch any settings if you just want to use the default
+wallpaper right away:
+  - Lively Wallpaper users: drag and drop the default
+    ascii-spiderman-logos-lively-wallpaper.zip into Lively (Section 2).
+  - Wallpaper Engine / Mac / Android users: use the included default
+    wallpaper.html directly out of the box (Sections 3, 4, and 5).
+
+Only use Section 1 below if you want to customize Logo Scale, ASCII
+Density, Cycle Speed, Transition Style, Suit Aura, Target FPS, Names
+HUD, or lock onto a custom logo playlist first.
+
+
+1. OPTIONAL - CUSTOMIZING YOUR OWN SETTINGS
+--------------------------------------------------------------------------
+Open index.html in any modern browser to preview all 14 emblems live
+and tune every parameter in the right-hand Inspector sidebar:
+
+  - Logo Mode       : Cycle all 14, pick a custom multi-logo playlist,
+                      or lock onto 1 emblem.
+  - Logo Scale      : Resize the emblem (0.40x - 1.40x) cleanly without
+                      losing ASCII character detail.
+  - ASCII Density   : Adjust character resolution (90 - 240 cols) live.
+  - Cycle Speed     : Control animation & cycle pacing (0.50x - 2.00x).
+  - Target FPS      : Pick 30, 60, 120, or Max (native monitor Hz).
+  - Transition Style: Curated Mix (CRT + Geodesic Whip + Symbiote +
+                      Nanotech), CRT Glitch Only, Geodesic Whip, or Cut.
+  - Suit Aura       : Contoured SDF Aura (Default) or Minimal OLED.
+  - Wallpaper Names : Toggle Era & Suit Title HUD in exported files.
+
+When it looks right, click "Export Wallpaper (.zip)" in the sidebar to
+download a complete, offline-ready wallpaper bundle with your exact
+settings baked in (or click "Standalone .html" for a single file).
+
+Your exported .zip contains:
+  - wallpaper.html        (100% offline WebGL2 wallpaper, up to Max Hz)
+  - LivelyInfo.json       (Lively Wallpaper metadata)
+  - LivelyProperties.json (Pre-filled Customize controls)
+  - preview.jpg           (Thumbnail of your chosen logo)
+  - INSTRUCTIONS.txt      (This setup guide)
+
+
+2. WINDOWS DESKTOP - LIVELY WALLPAPER (FREE, RECOMMENDED)
+--------------------------------------------------------------------------
+1. Install free Lively Wallpaper from the Microsoft Store or:
+   https://www.rocksdanister.com/lively/
+2. Drag and drop your downloaded .zip file directly onto the Lively
+   Wallpaper window (no need to unzip first).
+3. Right-click the wallpaper tile -> Customize anytime to adjust Logo
+   Mode, Logo Scale, ASCII Density, Cycle Speed, Target FPS (30/60/120/
+   Max), Show Logo & Era Names, Transition Style, Suit Aura, Bloom,
+   Ambient FX, or 3D Mouse Tilt & Parallax.
+
+
+3. WINDOWS DESKTOP - STEAM WALLPAPER ENGINE
+--------------------------------------------------------------------------
+1. Right-click your downloaded .zip -> Extract All to a permanent folder.
+2. Open Wallpaper Engine -> click "Open Wallpaper" -> "Open Offline
+   Wallpaper" -> select wallpaper.html from the extracted folder.
+3. Tip: You can also override settings via URL query params if needed:
+   wallpaper.html?logos=sm2,black-suit,stark&scale=0.75&density=180
+
+
+4. MACOS DESKTOP - PLASH (FREE)
+--------------------------------------------------------------------------
+1. Install Plash (free) from the Mac App Store.
+2. Unzip your downloaded .zip folder.
+3. Click the Plash menu bar icon -> Add Website -> Choose Local File
+   -> select wallpaper.html.
+
+
+5. ANDROID PHONE & TABLET
+--------------------------------------------------------------------------
+Option A (Free HTML Wallpaper App):
+  1. Install an HTML/Web Live Wallpaper loader from Google Play or
+     F-Droid (such as "WebLiveWallpaper" or "HTML Live Wallpaper").
+  2. Copy wallpaper.html to your phone's Downloads folder (or use a
+     hosted URL with ?logo=miles-itsv&scale=0.94&density=135&fps=60).
+  3. Open the loader app, pick wallpaper.html, and tap Set Wallpaper
+     (Home screen / Lock screen). Android pauses WebGL automatically
+     when the screen is off for zero idle battery drain.
+
+Option B (Wallpaper Engine Android App):
+  1. Import wallpaper.html into Steam Wallpaper Engine on PC.
+  2. Pair your phone and push it wirelessly to the free Wallpaper
+     Engine Android Companion app.
+==========================================================================
